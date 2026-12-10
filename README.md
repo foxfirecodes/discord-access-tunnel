@@ -7,11 +7,11 @@ and the relay sends the resulting application JWT in `CF-Access-Token`.
 
 ## Run the relay
 
-Install Go 1.24 or later and `cloudflared`. Copy the **Public Key** for your
+Install Rust 1.88 or later and `cloudflared`. Copy the **Public Key** for your
 Discord application from its Developer Portal settings.
 
 ```sh
-go run . \
+cargo run -- \
   --endpoint https://app.example.com/hooks/events \
   --discord-public-key YOUR_DISCORD_APPLICATION_PUBLIC_KEY
 ```
